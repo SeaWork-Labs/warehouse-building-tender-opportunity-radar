@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "仓库招投标采购机会雷达"
+display_name_en: "Warehouse Building Tender Opportunity Radar"
+short_description: "查询仓库建筑招投标采购机会"
+description: "查询各类仓库建筑新建、改扩建、迁建、维修加固及库房工程分项的招投标采购机会，覆盖普通仓库、立体仓库、自动化立体库、冷链冷库、恒温恒湿库、保税仓库、危化品仓库、粮食平房仓与筒仓等库房建筑，以及屋面墙体、地面防潮、钢结构、消防、制冷保温、通风照明、供配电等工程；按仓库类型、工程分项、采购阶段、资质工期、金额口径和原文证据整理；默认全国近30个自然日第1页，分析默认近6个月有限样本。"
+default_prompt: "使用 $warehouse-building-tender-opportunity-radar 查询仓库建筑招投标采购机会，并保留仓库类型、工程分项、资质工期和金额口径的核验状态。"
+examples_zh:
+  - "查全国近30天仓库建设与库房工程招投标采购项目，先看第1页。"
+  - "查立体库、冷链冷库、粮食仓房新建改扩建工程，区分土建、钢结构与消防制冷分项。"
+  - "分析近6个月仓库建筑项目中标线索，说明仓库类型、工程分项和金额口径。"
+examples_en:
+  - "Find nationwide warehouse building and warehouse works tenders from the past 30 days, starting with page one."
+  - "Find new build and expansion of multi-storey warehouses, cold storage and grain stores, separating civil, steel and fire and cooling works."
+  - "Analyze six months of warehouse building awards by warehouse type, works category and amount basis."
+interface:
+  display_name: "仓库招投标采购机会雷达"
+  short_description: "查询仓库建筑招投标采购机会"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $warehouse-building-tender-opportunity-radar 查询仓库建筑招投标采购机会。"
